@@ -2355,6 +2355,173 @@ export const stories: Story[] = [
     disclaimer:
         "This article provides an editorial summary of the Karnataka High Court judgment and applicable NEET-UG counselling provisions and is intended solely for informational and educational purposes. Readers should consult the official judgment, counselling bulletin and applicable regulations for authoritative legal guidance."
   },
+  
+  {
+    slug: "story-21",
+
+    title:
+      "Supreme Court To Examine Challenge To 50% Seat Expansion Linked With Women's Reservation",
+
+    category: "Supreme Court",
+
+    publishedAt: "2026-12-15T09:00:00+05:30",
+
+    readTime: "6 min read",
+
+    excerpt:
+      "The Supreme Court has agreed to hear a petition challenging the mandatory 50% expansion of the Lok Sabha and State Legislative Assemblies linked to the implementation of one-third reservation for women. The petitioner argues that women's reservation can be implemented within the existing strength of legislative bodies.",
+
+    image: "/images/story21.png",
+
+    sections: [
+      {
+        title: "Background",
+
+        content: [
+          "The Supreme Court has agreed to hear a petition challenging the constitutional amendments and delimitation legislation that mandate a 50% increase in the strength of the Lok Sabha and State Legislative Assemblies for implementing one-third reservation for women.",
+
+          "The petitioner, while supporting women's reservation in Parliament and State Assemblies, has questioned whether increasing the number of legislative seats can be made a mandatory condition for implementing the reservation.",
+
+          "The matter was mentioned before the Supreme Court on December 15, 2026. Following the mention, the Court agreed to list it for hearing on January 6, 2027, after reopening following the winter vacation."
+        ]
+      },
+
+      {
+        title: "Challenge Directed Against Compulsory Expansion Of Legislative Bodies",
+
+        content: [
+          "The writ petition has been filed under Article 32 of the Constitution by advocate Priyanka Dwivedi.",
+
+          "It challenges the relevant provisions of the Constitution (One Hundred and Seventh Amendment) Act, 2026, and the Delimitation Act, 2026, insofar as they make a 50% increase in legislative seats necessary for implementing women's reservation.",
+
+          "The petitioner has specifically questioned the proviso to Article 334A, as substituted by the 107th Constitutional Amendment, which provides for a 50% increase in the seats allocated to each State and Union Territory in the Lok Sabha, as well as the total strength of State Legislative Assemblies.",
+
+          "The petition also challenges amendments to Articles 81 and 170, which increase the maximum permissible strength of the Lok Sabha from 550 to 850 and that of State Legislative Assemblies from 500 to 650.",
+
+          "Section 10 of the Delimitation Act, 2026, which provides for the 50% increase in seats, has also been questioned."
+        ]
+      },
+
+      {
+        title: "Petitioner Says Women's Reservation Can Be Implemented Within Existing Strength",
+
+        content: [
+          "The central argument is that reservation and enlargement of legislative bodies are two distinct constitutional concepts.",
+
+          "According to the petitioner, reservation determines who can contest or occupy particular seats, whereas enlargement concerns the total number of representatives in a legislative institution.",
+
+          "The plea argues that one-third of the existing 543 elected Lok Sabha seats would amount to approximately 181 seats. Therefore, women's reservation could be implemented within the existing strength of the House without increasing the total number of seats.",
+
+          "The petitioner seeks a declaration that Articles 330A and 332A, which provide for one-third reservation for women in the Lok Sabha and State Legislative Assemblies, along with Article 334A, should be implemented without making the proposed expansion a prerequisite."
+        ]
+      },
+
+      {
+        title: "Challenge Raises Concerns Over Federal Balance",
+
+        content: [
+          "The petition also raises concerns about the constitutional implications of increasing the strength of the Lok Sabha while leaving the Rajya Sabha's strength unchanged.",
+
+          "It contends that increasing the elected strength of the Lok Sabha from 543 to approximately 815 would alter the numerical relationship between the two Houses.",
+
+          "According to the plea, the existing Lok Sabha-Rajya Sabha ratio of approximately 2.2:1 would change to around 3.3:1. This, the petitioner argues, could affect the balance between the Houses, including their participation in joint sittings under Article 108 of the Constitution.",
+
+          "The petition further points out that the permissible strength of the Union Council of Ministers is linked to the strength of the Lok Sabha under Article 75(1A). Consequently, the proposed expansion could increase the permissible size of the Council of Ministers from 81 to 122.",
+
+          "The petitioner has argued that these changes have implications for federalism, representative democracy and the constitutional balance between the two Houses of Parliament."
+        ]
+      },
+
+      {
+        title: "Questions Raised Over Census Basis And Financial Implications",
+
+        content: [
+          "Another issue raised in the petition concerns the continued reliance on the 1971 Census for allocation of seats among States until 2051, while the latest published census figures, namely the 2011 Census, are to be used for drawing constituencies.",
+
+          "The petitioner has also questioned the financial implications of increasing the number of elected representatives.",
+
+          "According to the plea, additional members would require expenditure towards salaries, allowances, accommodation, office facilities and staff. Similar recurring expenditure would arise for States following the expansion of their Legislative Assemblies.",
+
+          "The petitioner argues that such additional expenditure is not necessary for implementing women's reservation, which could instead be accommodated within the existing strength of legislative bodies."
+        ]
+      },
+
+      {
+        title: "Supreme Court Fixes January 6 For Hearing",
+
+        content: [
+          "Senior Advocate Vikas Singh mentioned the matter before the Bench of the Chief Justice of India and sought an early hearing.",
+
+          "He submitted that the women's reservation legislation had already been passed in 2023 and questioned the need to delay its implementation until the proposed expansion of legislative seats.",
+
+          "During the exchange, Justice Joymalya Bagchi remarked: “We are not the third chamber of the Parliament.”",
+
+          "When the petitioner's counsel referred to the Supreme Court's power of judicial review, Justice Bagchi observed that judicial review of a constitutional amendment is limited.",
+
+          "CJI Surya Kant indicated that the matter could be taken up after the Court reopened in January and agreed to list it on January 6, 2027.",
+
+          "The petition therefore seeks judicial examination of the requirement of increasing legislative strength, without challenging the objective of providing one-third reservation to women."
+        ]
+      }
+    ],
+
+    quote: {
+      text: "We are not the third chamber of the Parliament.",
+      author: "Justice Joymalya Bagchi"
+    },
+
+    highlightsTitle: "Key Highlights",
+
+    highlights: [
+      {
+        title: "Constitutional Challenge",
+        description:
+          "The petition challenges the Constitution (107th Amendment) Act, 2026, and the Delimitation Act, 2026, over the mandatory 50% increase in legislative seats."
+      },
+      {
+        title: "Existing Strength",
+        description:
+          "The petitioner argues that one-third reservation for women can be implemented within the existing 543 elected Lok Sabha seats."
+      },
+      {
+        title: "Federal Balance",
+        description:
+          "The plea raises concerns over the changing numerical relationship between the Lok Sabha and Rajya Sabha and its implications for joint sittings."
+      },
+      {
+        title: "Financial Implications",
+        description:
+          "The petition questions the additional expenditure on salaries, allowances, accommodation and staff resulting from expanding legislative bodies."
+      },
+      {
+        title: "Next Hearing",
+        description:
+          "The Supreme Court has agreed to list the matter for hearing on January 6, 2027."
+      }
+    ],
+
+    legalSignificance:
+      "The petition raises important constitutional questions concerning the relationship between women's reservation and the expansion of legislative bodies. It seeks judicial examination of whether increasing legislative strength can be made a compulsory condition for implementing reservation, while also questioning the potential implications for federalism, parliamentary balance and public expenditure.",
+
+    caseDetails: {
+      caseName: "Priyanka Dwivedi v. Union of India",
+
+      court: "Supreme Court of India",
+
+      bench: "Chief Justice of India Surya Kant and Justice Joymalya Bagchi",
+
+      decisionDate: "15 December 2026",
+
+      caseNumber: "Writ Petition under Article 32 of the Constitution",
+
+      disclaimer:
+        "The petition challenges provisions of the Constitution (One Hundred and Seventh Amendment) Act, 2026, and the Delimitation Act, 2026."
+    },
+
+    disclaimer:
+      "This article is intended solely for informational purposes and summarises the petition and proceedings before the Supreme Court. The matter is pending consideration, and the issues raised represent the petitioner's arguments and not findings of the Court. Readers should refer to the original court documents and proceedings for complete details."
+  },
+
 
 
 ];
