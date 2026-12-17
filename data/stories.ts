@@ -2522,6 +2522,167 @@ export const stories: Story[] = [
       "This article is intended solely for informational purposes and summarises the petition and proceedings before the Supreme Court. The matter is pending consideration, and the issues raised represent the petitioner's arguments and not findings of the Court. Readers should refer to the original court documents and proceedings for complete details."
   },
 
+  {
+    slug: "story-22",
+
+    title:
+      "Supreme Court Directs Action Against 198 Tanneries In Tamil Nadu Over Continued Palar River Pollution",
+
+    category: "Supreme Court",
+
+    publishedAt: "2026-12-14T09:00:00+05:30",
+
+    readTime: "6 min read",
+
+    excerpt:
+      "The Supreme Court has directed the Tamil Nadu Pollution Control Board to issue closure notices to 198 tanneries in Vellore district over continued discharge of untreated effluents into the Palar River. The Court has also ordered fresh inspections and sought accountability from pollution control authorities.",
+
+    image: "/images/story22.png",
+
+    sections: [
+      {
+        title: "Supreme Court Questions Pollution Board's Failure To Enforce Its Directions",
+
+        content: [
+          "The Supreme Court has strongly criticised the Tamil Nadu Pollution Control Board (TNPCB) over its failure to prevent the continued discharge of untreated industrial effluents into the Palar River in Vellore district.",
+
+          "The matter came before a Bench comprising Justice J.B. Pardiwala and Justice K. Vinod Chandran after an Environmental Audit Committee (EAC) submitted a report indicating that tanneries continued to discharge untreated effluents into the river despite earlier directions issued by the Supreme Court.",
+
+          "Taking note of the report, Justice Pardiwala sought an explanation from the Tamil Nadu Pollution Control Board.",
+
+          "The Court expressed displeasure over the Board's apparent failure to ensure compliance with environmental requirements, despite having the statutory authority and resources to take corrective measures.",
+
+          "Justice Pardiwala orally remarked: “Disgusting. Absolutely disgusting. Thoroughly useless people. This board has no regards to the rule of law. It reeks of corruption in the board which leads to laxity.”",
+
+          "The Judge further criticised the lack of willingness to enforce environmental regulations, observing that the authorities had the power and means to act but lacked the necessary political will."
+        ]
+      },
+
+      {
+        title: "Notices For Closure Of 198 Tanneries Directed",
+
+        content: [
+          "The Supreme Court directed the Tamil Nadu Pollution Control Board to immediately take steps to address the deficiencies identified in the Environmental Audit Committee's report.",
+
+          "The Board was specifically directed to issue notices for the closure of 198 tanneries in Vellore district.",
+
+          "The Court made it clear that the affected units should not be permitted to reopen until they complied with the applicable environmental norms.",
+
+          "The Bench further warned that if the deficiencies identified by the Committee, particularly those relating to the functioning of illegal tanneries, were not addressed within two weeks, it would consider passing further appropriate orders.",
+
+          "The Court stated: “We make it clear that if the deficiencies as pointed out by the Committee with regards to the functioning of illegal tanneries are not taken care of within a period of 2 weeks, we shall proceed to pass further appropriate orders.”"
+        ]
+      },
+
+      {
+        title: "Environmental Audit Committee Asked To Conduct Fresh Inspection",
+
+        content: [
+          "The Bench also directed the Environmental Audit Committee to carry out another detailed inspection and submit a fresh report to the Court.",
+
+          "The purpose of the inspection is to verify whether the authorities and the concerned industries have complied with the Supreme Court's earlier directions.",
+
+          "The Tamil Nadu Pollution Control Board was directed to coordinate with the Committee during the exercise.",
+
+          "The Court also required the Board's Chairperson to remain present on the next date of hearing.",
+
+          "Justice Pardiwala emphasised that the Board must begin implementing the directions immediately and asked the Chairperson to report the steps taken towards compliance."
+        ]
+      },
+
+      {
+        title: "Supreme Court's Earlier Directions On Palar River Pollution",
+
+        content: [
+          "The present proceedings form part of the Supreme Court's continuing monitoring of environmental damage caused by tannery operations in Vellore.",
+
+          "In January 2025, the Supreme Court had issued comprehensive directions concerning pollution of the Palar River and surrounding areas.",
+
+          "In that earlier decision, the Court noted that the discharge of untreated or partially treated effluents had caused serious damage to water bodies, groundwater and agricultural land, adversely affecting farmers, local residents and tannery workers.",
+
+          "The Court had invoked the polluter pays principle and directed the State Government to compensate affected families and individuals, with liberty to recover the amounts from the polluting industries.",
+
+          "It had also directed the constitution of an expert committee to assess ecological damage, recommend remedial measures and oversee their implementation.",
+
+          "Other directions included inspection of tannery units, coordination between State and Central Pollution Control Boards, assessment of effluent standards and measures for restoring the Palar River.",
+
+          "The Court had characterised the directions as a continuing mandamus, keeping the matter open for periodic monitoring of compliance."
+        ]
+      },
+
+      {
+        title: "Court Seeks Accountability From Pollution Control Authorities",
+
+        content: [
+          "The latest directions reflect the Supreme Court's concern that the earlier environmental safeguards and monitoring measures have not resulted in adequate compliance.",
+
+          "By directing closure notices against 198 tanneries, requiring fresh inspections and insisting on the presence of the Board's Chairperson, the Court has sought to ensure that its environmental directions are implemented on the ground.",
+
+          "The matter will be considered again after the Environmental Audit Committee submits its fresh report and the Pollution Control Board apprises the Court of the action taken."
+        ]
+      }
+    ],
+
+    quote: {
+      text:
+        "We make it clear that if the deficiencies as pointed out by the Committee with regards to the functioning of illegal tanneries are not taken care of within a period of 2 weeks, we shall proceed to pass further appropriate orders.",
+      author: "Supreme Court of India"
+    },
+
+    highlightsTitle: "Key Highlights",
+
+    highlights: [
+      {
+        title: "198 Tanneries",
+        description:
+          "TNPCB directed to issue closure notices to 198 tanneries in Vellore district over continued pollution of the Palar River."
+      },
+      {
+        title: "Reopening Restricted",
+        description:
+          "Affected units cannot resume operations until they comply with applicable environmental standards."
+      },
+      {
+        title: "Fresh Inspection",
+        description:
+          "The Environmental Audit Committee has been directed to conduct another detailed inspection and submit a fresh report."
+      },
+      {
+        title: "Two-Week Deadline",
+        description:
+          "The Court warned that further orders may follow if identified deficiencies are not addressed within two weeks."
+      },
+      {
+        title: "Accountability Of TNPCB",
+        description:
+          "The Board's Chairperson must remain present at the next hearing and report the action taken."
+      }
+    ],
+
+    legalSignificance:
+      "The proceedings reinforce the Supreme Court's continuing oversight of environmental compliance and the enforcement responsibilities of pollution control authorities. The directions highlight the application of the polluter pays principle, the importance of environmental audits and the need for effective implementation of judicial orders to protect rivers, groundwater, agricultural land and affected communities.",
+
+    caseDetails: {
+      caseName:
+        "Vellore District Environment Monitoring Committee, represented by its Secretary Mr. R. Rajendran v. State of Tamil Nadu & Others",
+
+      court: "Supreme Court of India",
+
+      bench: "Justice J.B. Pardiwala and Justice K. Vinod Chandran",
+
+      decisionDate: "14 December 2026",
+
+      caseNumber: "SLP (Civil) Nos. 23633–23634 of 2010 and connected matters",
+
+      disclaimer:
+        "The proceedings concern continued tannery pollution affecting the Palar River in Vellore district and compliance with the Supreme Court's earlier environmental directions."
+    },
+
+    disclaimer:
+      "This article is intended solely for informational purposes and summarises the Supreme Court's proceedings and directions. Readers should refer to the complete court orders for the full reasoning, operative directions and subsequent developments."
+  },
+
+
 
 
 ];
