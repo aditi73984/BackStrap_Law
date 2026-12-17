@@ -2681,6 +2681,148 @@ export const stories: Story[] = [
     disclaimer:
       "This article is intended solely for informational purposes and summarises the Supreme Court's proceedings and directions. Readers should refer to the complete court orders for the full reasoning, operative directions and subsequent developments."
   },
+  {
+    slug: "story-23",
+
+    title:
+      "Allahabad High Court Criticises Practice Of Bypassing Statutory Appeals To Invoke Writ Jurisdiction",
+
+    category: "Allahabad High Court",
+
+    publishedAt: "2026-12-17T09:00:00+05:30",
+
+    readTime: "6 min read",
+
+    excerpt:
+      "The Allahabad High Court has declined to entertain a writ petition challenging proceedings under the Uttar Pradesh Control of Goondas Act, 1970, observing that litigants should ordinarily exhaust an available statutory appeal before invoking Article 226 of the Constitution.",
+
+    image: "/images/story23.png",
+
+    sections: [
+      {
+        title: "High Court Questions Direct Invocation Of Article 226",
+
+        content: [
+          "The Allahabad High Court has expressed concern over the growing practice of litigants approaching the High Court directly under Article 226 of the Constitution, despite having an effective statutory remedy of appeal available under the relevant legislation.",
+
+          "A Division Bench comprising Justice Shekhar B. Saraf and Justice Rajeev Bharti observed that directly invoking writ jurisdiction without first exhausting an available statutory remedy defeats the legislative intent behind the prescribed appellate mechanism and unnecessarily burdens the High Court.",
+
+          "The Court was hearing a petition filed by Prince alias Prince Rawat, challenging an externment order dated November 13, 2026, along with a notice dated August 31, 2026, issued under Section 3 of the Uttar Pradesh Control of Goondas Act, 1970.",
+
+          "The petitioner had approached the High Court under Article 226 instead of availing the appellate remedy provided under the Act.",
+
+          "Expressing its concern over this practice, the Bench observed: “This Court fails to understand why, despite the availability of an efficacious statutory remedy, litigants are advised to directly invoke the extraordinary writ jurisdiction of this Court under Article 226 of the Constitution of India, without first availing themselves of the remedy specifically provided under the relevant statute.”",
+
+          "The Court emphasised that constitutional judicial review cannot be treated as a substitute for an effective statutory appellate or remedial mechanism."
+        ]
+      },
+
+      {
+        title: "Petitioner Challenged Notice Based On Criminal Cases",
+
+        content: [
+          "The petitioner's case was that the notice initiating proceedings against him had been issued on the basis of three criminal cases registered against him, which, according to him, did not justify the action taken under the Goondas Act.",
+
+          "His counsel relied upon the Allahabad High Court's earlier judgment in Goverdhan v. State of U.P., wherein a notice issued under the Act had been set aside on the ground that a person could not be categorised as a Goonda merely because of his implication in two criminal cases.",
+
+          "The State, however, raised a preliminary objection regarding the maintainability of the writ petition.",
+
+          "The Additional Government Advocate submitted that the petitioner had an efficacious alternative remedy of appeal under Section 6 of the Uttar Pradesh Control of Goondas Act, 1970, before the concerned Commissioner.",
+
+          "The State argued that instead of pursuing this statutory remedy, the petitioner had directly approached the High Court under Article 226."
+        ]
+      },
+
+      {
+        title: "Section 6 Of Goondas Act Provides Statutory Appeal",
+
+        content: [
+          "Accepting the State's objection, the Bench noted that Section 6 of the Uttar Pradesh Control of Goondas Act provides an effective appellate remedy against an order passed under Section 3.",
+
+          "The Court reiterated that although the jurisdiction of the High Court under Article 226 is wide, its exercise is subject to certain self-imposed limitations.",
+
+          "One such limitation is the availability of an effective alternative statutory remedy.",
+
+          "The Bench clarified that the rule requiring exhaustion of alternative remedies is not absolute. The High Court may still exercise its writ jurisdiction in exceptional circumstances, including cases involving lack of jurisdiction on the part of the authority, violation of fundamental rights, or breach of the principles of natural justice.",
+
+          "However, the Bench found that the petitioner had failed to establish any exceptional circumstance warranting departure from the ordinary rule.",
+
+          "The Court observed: “In the present case, learned counsel for the petitioner has failed to point out any exceptional circumstance warranting departure from the aforesaid rule.”"
+        ]
+      },
+
+      {
+        title: "Writ Jurisdiction Cannot Replace Statutory Appellate Mechanism",
+
+        content: [
+          "The High Court emphasised that litigants should ordinarily pursue the remedies specifically provided under the relevant enactment before invoking the extraordinary jurisdiction of the High Court.",
+
+          "It noted that bypassing an available appellate mechanism not only undermines the statutory framework but also contributes to unnecessary litigation before the writ court.",
+
+          "Accordingly, the Bench declined to entertain the petition and disposed of it with liberty to the petitioner to avail himself of the statutory appeal under Section 6 of the Uttar Pradesh Control of Goondas Act, 1970."
+        ]
+      }
+    ],
+
+    quote: {
+      text:
+        "In the present case, learned counsel for the petitioner has failed to point out any exceptional circumstance warranting departure from the aforesaid rule.",
+      author: "Allahabad High Court"
+    },
+
+    highlightsTitle: "Key Highlights",
+
+    highlights: [
+      {
+        title: "Alternative Remedy",
+        description:
+          "The Court emphasised that litigants should ordinarily exhaust an effective statutory appeal before invoking writ jurisdiction."
+      },
+      {
+        title: "Section 6 Appeal",
+        description:
+          "The Uttar Pradesh Control of Goondas Act, 1970 provides an appellate remedy before the concerned Commissioner."
+      },
+      {
+        title: "Exceptions Recognised",
+        description:
+          "Writ jurisdiction may still be exercised in exceptional cases involving lack of jurisdiction, violation of fundamental rights or breach of natural justice."
+      },
+      {
+        title: "Petitioner's Challenge",
+        description:
+          "The petitioner challenged proceedings based on three criminal cases under the Uttar Pradesh Control of Goondas Act."
+      },
+      {
+        title: "Outcome",
+        description:
+          "The High Court declined to entertain the writ petition but granted liberty to pursue the statutory appeal."
+      }
+    ],
+
+    legalSignificance:
+      "The judgment reiterates the principle that the availability of an effective alternative statutory remedy is ordinarily a ground for the High Court to decline the exercise of writ jurisdiction under Article 226. It also clarifies that this rule is not absolute and that constitutional courts retain the power to intervene in exceptional circumstances. The decision highlights the importance of respecting statutory appellate mechanisms while preserving the constitutional scope of judicial review.",
+
+    caseDetails: {
+      caseName:
+        "Prince @ Prince Rawat v. State of U.P. Through Additional Chief Secretary, Home, U.P., Lucknow & Others",
+
+      court: "Allahabad High Court",
+
+      bench: "Justice Shekhar B. Saraf and Justice Rajeev Bharti",
+
+      decisionDate: "17 December 2026",
+
+      citation: "2026 LiveLaw (AB) 1033",
+
+      disclaimer:
+        "The writ petition was disposed of with liberty to the petitioner to pursue the statutory appeal under Section 6 of the Uttar Pradesh Control of Goondas Act, 1970."
+    },
+
+    disclaimer:
+      "This article is intended solely for informational purposes and summarises the Allahabad High Court's observations and decision. Readers should refer to the complete judgment for the full legal reasoning and operative directions."
+  },
+
 
 
 
