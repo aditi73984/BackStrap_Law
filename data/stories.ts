@@ -2057,8 +2057,6 @@ export const stories: Story[] = [
 
     image: "/images/story19.png",
 
-    featured: true,
-
     sections: [
         {
             title: "Delhi High Court Sets Aside Bail Order",
@@ -2372,6 +2370,8 @@ export const stories: Story[] = [
       "The Supreme Court has agreed to hear a petition challenging the mandatory 50% expansion of the Lok Sabha and State Legislative Assemblies linked to the implementation of one-third reservation for women. The petitioner argues that women's reservation can be implemented within the existing strength of legislative bodies.",
 
     image: "/images/story21.png",
+
+    featured: true,
 
     sections: [
       {
