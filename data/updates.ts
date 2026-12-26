@@ -1463,8 +1463,6 @@ export const updates: Update[] = [
 
         cardImage: "/images/update13.png",
 
-        featured: true,
-
         sections: [
             {
                 title: "Former High Court Judge Passes Away At 71",
@@ -1552,7 +1550,7 @@ export const updates: Update[] = [
     },
 
     {
-    slug: "update-2",
+    slug: "update-14",
 
     title:
         "India Set To Get Its First Woman Chief Justice In 2027; Justice B.V. Nagarathna Expected To Serve 36 Days",
@@ -1566,7 +1564,9 @@ export const updates: Update[] = [
     excerpt:
         "Justice B.V. Nagarathna is expected to become India's first woman Chief Justice of India on September 24, 2027. Her anticipated tenure is expected to last 36 days, until her scheduled retirement on October 29, 2027.",
 
-    image: "/images/update2.png",
+    image: "/images/update14.png",
+
+    featured: true,
 
     sections: [
         {
