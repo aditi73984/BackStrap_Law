@@ -1551,6 +1551,113 @@ export const updates: Update[] = [
             "This news update is an editorial summary of publicly reported events and judicial proceedings and is intended solely for informational and educational purposes."
     },
 
+    {
+    slug: "update-2",
+
+    title:
+        "India Set To Get Its First Woman Chief Justice In 2027; Justice B.V. Nagarathna Expected To Serve 36 Days",
+
+    category: "Supreme Court",
+
+    publishedAt: "2026-12-26T09:00:00+05:30",
+
+    readTime: "5 min read",
+
+    excerpt:
+        "Justice B.V. Nagarathna is expected to become India's first woman Chief Justice of India on September 24, 2027. Her anticipated tenure is expected to last 36 days, until her scheduled retirement on October 29, 2027.",
+
+    image: "/images/update2.png",
+
+    sections: [
+        {
+        title: "Succession Timeline: From Justice Surya Kant To Justice Nagarathna",
+
+        content: [
+            "India is expected to witness a historic moment in its judicial history in 2027, when Justice Bangalore Venkataramiah Nagarathna is set to become the country's first woman Chief Justice of India (CJI).",
+
+            "Nearly 77 years after the Supreme Court of India came into existence on January 26, 1950, no woman has occupied the office of the Chief Justice of India. Justice Nagarathna is next in line under the established seniority convention and is expected to assume the office on September 24, 2027.",
+
+            "However, her tenure is likely to last only 36 days, as she is due to retire on October 29, 2027, upon attaining the age of 65 years.",
+
+            "The anticipated succession follows the retirement schedule of the senior-most judges of the Supreme Court.",
+
+            "The present Chief Justice of India, Justice Surya Kant, is due to retire on February 9, 2027. He is expected to be succeeded by Justice Vikram Nath, whose retirement is scheduled for September 23, 2027.",
+
+            "Thereafter, Justice B.V. Nagarathna is expected to take over as the 55th Chief Justice of India on September 24, 2027.",
+
+            "The anticipated sequence is as follows: Justice Surya Kant is expected to retire on February 9, 2027; Justice Vikram Nath is expected to serve as CJI from February 10 to September 23, 2027; and Justice B.V. Nagarathna is expected to assume office on September 24, 2027, before retiring on October 29, 2027.",
+
+            "These dates are based on the judges' official retirement schedules and the convention of appointing the senior-most judge as the next CJI. The formal appointment will be made through the constitutional process."
+        ]
+        },
+
+        {
+        title: "First Woman To Head The Supreme Court",
+
+        content: [
+            "Justice Nagarathna's expected elevation would mark a significant institutional milestone.",
+
+            "Since the Supreme Court began functioning in 1950, all Chief Justices of India have been men. Although women have served as judges of the Supreme Court for more than three decades, none has so far headed the institution.",
+
+            "The first woman to become a Supreme Court judge was Justice M. Fathima Beevi, who was appointed on October 6, 1989.",
+
+            "Another important milestone came in 1991, when Justice Leila Seth became the first woman Chief Justice of a State High Court, taking charge of the Himachal Pradesh High Court.",
+
+            "Justice Nagarathna's expected elevation would therefore add another significant chapter to the history of women's participation in India's higher judiciary."
+        ]
+        },
+
+        {
+        title: "A Historic Appointment With A Brief Tenure",
+
+        content: [
+            "Although Justice Nagarathna is expected to hold the office for only 36 days, her appointment would have significance beyond the length of her tenure.",
+
+            "It would mark the first occasion on which a woman presides over the Supreme Court as its Chief Justice and occupies the highest judicial office in the country.",
+
+            "Her expected appointment also brings renewed attention to the representation of women in constitutional institutions and the long journey of women judges in India's judicial system."
+        ]
+        }
+    ],
+
+    highlightsTitle: "Key Highlights",
+
+    highlights: [
+        {
+        title: "First Woman CJI",
+        description:
+            "Justice B.V. Nagarathna is expected to become the first woman Chief Justice of India."
+        },
+        {
+        title: "Expected Appointment",
+        description:
+            "She is expected to assume office as the 55th CJI on September 24, 2027."
+        },
+        {
+        title: "36-Day Tenure",
+        description:
+            "Her expected tenure will conclude on October 29, 2027, upon her scheduled retirement."
+        },
+        {
+        title: "Succession Before Her",
+        description:
+            "Justice Surya Kant is expected to be succeeded by Justice Vikram Nath before Justice Nagarathna takes office."
+        },
+        {
+        title: "Historic Milestone",
+        description:
+            "Her expected elevation would mark the first time a woman heads the Supreme Court of India."
+        }
+    ],
+
+    legalSignificance:
+        "The expected appointment of Justice B.V. Nagarathna would represent a historic milestone in the representation of women in India's higher judiciary. It would bring a woman to the highest judicial office in the country for the first time since the Supreme Court's establishment in 1950, highlighting the evolving participation of women in constitutional institutions.",
+
+    disclaimer:
+        "This update is based on the judges' scheduled retirement dates and the established seniority convention. Justice B.V. Nagarathna's elevation remains subject to the formal constitutional appointment process. The expected succession dates and tenure may be subject to change."
+    },
+
+
                         
                 
 
