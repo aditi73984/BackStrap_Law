@@ -2371,8 +2371,6 @@ export const stories: Story[] = [
 
     image: "/images/story21.png",
 
-    featured: true,
-
     sections: [
       {
         title: "Background",
@@ -2839,6 +2837,8 @@ export const stories: Story[] = [
       "Justice B.V. Nagarathna is expected to become India's first woman Chief Justice of India in September 2027. From her early legal career in Karnataka to landmark Supreme Court opinions on demonetisation, remission and constitutional accountability, her anticipated elevation marks a historic moment for India's higher judiciary.",
 
     image: "/images/story24.png",
+
+    featured: true,
 
     sections: [
       {
