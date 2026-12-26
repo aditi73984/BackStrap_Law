@@ -2823,6 +2823,249 @@ export const stories: Story[] = [
       "This article is intended solely for informational purposes and summarises the Allahabad High Court's observations and decision. Readers should refer to the complete judgment for the full legal reasoning and operative directions."
   },
 
+  {
+    slug: "story-24",
+
+    title:
+      "Justice B.V. Nagarathna: The Woman Set To Make Judicial History As India's First Female Chief Justice",
+
+    category: "Supreme Court",
+
+    publishedAt: "2026-12-26T09:00:00+05:30",
+
+    readTime: "9 min read",
+
+    excerpt:
+      "Justice B.V. Nagarathna is expected to become India's first woman Chief Justice of India in September 2027. From her early legal career in Karnataka to landmark Supreme Court opinions on demonetisation, remission and constitutional accountability, her anticipated elevation marks a historic moment for India's higher judiciary.",
+
+    image: "/images/story24.png",
+
+    sections: [
+      {
+        title: "From The Karnataka Bar To The Supreme Court",
+
+        content: [
+          "For nearly eight decades, the office of the Chief Justice of India has remained occupied exclusively by men. Since the Supreme Court of India began functioning on January 26, 1950, 53 individuals have held the country's highest judicial office, but no woman has ever presided over the institution.",
+
+          "That may change in 2027. Justice Bangalore Venkataramiah Nagarathna, a sitting judge of the Supreme Court of India, is expected to become the country's first woman Chief Justice of India under the established convention of appointing the senior-most judge to the position.",
+
+          "Her expected tenure, however, will be brief. Scheduled to assume office on September 24, 2027, she is due to retire on October 29, 2027, giving her approximately 36 days at the helm of the Supreme Court.",
+
+          "Yet, the significance of her anticipated appointment cannot be measured merely by the number of days she is expected to serve. It represents a milestone in the history of women's participation in India's higher judiciary.",
+
+          "Born on October 30, 1962, in Bengaluru, Justice Nagarathna pursued her undergraduate education at Jesus and Mary College, University of Delhi, where she completed her Bachelor of Arts (Honours) in History in 1984.",
+
+          "She subsequently obtained her law degree from the Campus Law Centre, University of Delhi, in July 1987.",
+
+          "Justice Nagarathna began practising law in 1987, initially working with KESVY & Co., Advocates. She later established an independent legal practice in July 1994.",
+
+          "During her years as an advocate, she dealt with a wide range of legal subjects, including constitutional law, administrative law, commercial law, family law and other civil matters. She also represented the Karnataka State Legal Services Authority and the Karnataka High Court Legal Services Committee.",
+
+          "Her judicial career began with her appointment as an Additional Judge of the Karnataka High Court on February 18, 2008. She became a Permanent Judge on February 17, 2010.",
+
+          "During her tenure at the Karnataka High Court, she also served as President of the Karnataka Judicial Academy and the Bangalore Mediation Centre.",
+
+          "On August 31, 2021, she was elevated to the Supreme Court of India along with Justices Vikram Nath, J.K. Maheshwari and M.M. Sundresh.",
+
+          "Her elevation placed her in the line of succession for the country's highest judicial office."
+        ]
+      },
+
+      {
+        title: "A Family Connection With The Office Of CJI",
+
+        content: [
+          "Justice Nagarathna's anticipated elevation carries an unusual historical connection.",
+
+          "She is the daughter of Justice E.S. Venkataramiah, who served as the 19th Chief Justice of India in 1989.",
+
+          "Justice E.S. Venkataramiah assumed office on June 19, 1989, and retired on December 17, 1989.",
+
+          "If the established succession convention is followed in 2027, Justice Nagarathna would become the first woman to hold the office of CJI, making the father-daughter connection particularly notable in the history of the Supreme Court.",
+
+          "However, her expected elevation is not simply a matter of family legacy. It follows her own judicial career, which includes several significant decisions involving constitutional interpretation, criminal law, governance and individual rights."
+        ]
+      },
+
+      {
+        title: "Judgments That Have Drawn National Attention",
+
+        content: [
+          "Justice Nagarathna has been part of several important Supreme Court decisions. Some of her opinions have attracted particular attention for their treatment of constitutional powers, executive action and individual liberties."
+        ]
+      },
+
+      {
+        title: "Demonetisation: The Lone Dissenting Opinion",
+
+        content: [
+          "One of her most widely discussed opinions came in Vivek Narayan Sharma v. Union of India (2023), concerning the Union Government's 2016 demonetisation exercise.",
+
+          "A five-judge Constitution Bench upheld the demonetisation measure by a 4:1 majority.",
+
+          "Justice Nagarathna delivered the sole dissenting opinion, holding that the demonetisation exercise was unlawful because the proposal had been initiated by the Central Government rather than through the statutory process contemplated under Section 26(2) of the Reserve Bank of India Act, 1934.",
+
+          "She distinguished between the objective of the measure and the legality of the procedure adopted to implement it.",
+
+          "Her opinion acknowledged that the stated objectives of demonetisation were well-intentioned but concluded that the process followed was legally defective.",
+
+          "The dissent became an important part of the debate concerning the limits of executive power and the role of statutory procedure in major economic decisions."
+        ]
+      },
+
+      {
+        title: "Bilkis Bano Case: Remission Orders Set Aside",
+
+        content: [
+          "In Bilkis Yakub Rasool v. Union of India (2024), Justice Nagarathna authored the judgment setting aside the remission granted by the Gujarat Government to 11 convicts in the Bilkis Bano gang rape and murder case.",
+
+          "The Supreme Court held that the Gujarat Government was not the appropriate government to decide the remission applications because the convicts had been tried and sentenced by a court in Maharashtra.",
+
+          "The Court ruled that the competent government was Maharashtra, not Gujarat.",
+
+          "The judgment examined the limits of State Government authority in granting remission and emphasised that statutory powers must be exercised by the authority legally empowered to do so.",
+
+          "The decision also addressed the legality of the process through which the remission orders had been issued."
+        ]
+      },
+
+      {
+        title: "Freedom Of Speech And Ministerial Accountability",
+
+        content: [
+          "In Kaushal Kishore v. State of Uttar Pradesh (2023), a Constitution Bench considered whether additional restrictions could be imposed on the freedom of speech of public functionaries and whether the government could be held vicariously liable for statements made by its ministers.",
+
+          "Justice Nagarathna authored a separate concurring opinion.",
+
+          "While agreeing with the majority on the principal constitutional questions, she offered a distinct perspective on the responsibility of the government for statements made by its ministers.",
+
+          "She observed that where a minister's statement reflects the official position of the government, the government may be held accountable. However, statements representing an individual's personal views cannot automatically be attributed to the government.",
+
+          "The case arose from remarks made in connection with the Bulandshahr rape incident and involved questions concerning Article 19 and the constitutional principle of collective responsibility."
+        ]
+      },
+
+      {
+        title: "Bribery Cases And Circumstantial Evidence",
+
+        content: [
+          "In Neeraj Dutta v. State (Government of NCT of Delhi) (2023), Justice Nagarathna authored the judgment concerning the evidentiary requirements for establishing offences under the Prevention of Corruption Act, 1988.",
+
+          "The Court held that a public servant could be convicted for demanding or accepting a bribe even where direct evidence was unavailable, provided the necessary facts were established through circumstantial evidence.",
+
+          "The decision addressed the practical difficulties involved in proving corruption offences, which frequently occur without independent witnesses or direct documentary evidence."
+        ]
+      },
+
+      {
+        title: "Her Expected Appointment And The 36-Day Tenure",
+
+        content: [
+          "Justice Nagarathna is expected to become the 55th Chief Justice of India on September 24, 2027.",
+
+          "The anticipated succession will follow the retirement of Justice Surya Kant, scheduled for February 9, 2027, and the subsequent tenure of Justice Vikram Nath, who is expected to retire on September 23, 2027.",
+
+          "Justice Nagarathna will then have approximately 36 days before reaching the age of 65 and retiring on October 29, 2027.",
+
+          "The short tenure is a consequence of the retirement-age framework applicable to Supreme Court judges and the seniority-based succession convention.",
+
+          "The appointment, if formally made, would be historic even though it would not involve a prolonged tenure."
+        ]
+      },
+
+      {
+        title: "The Larger Question: Women's Representation In The Higher Judiciary",
+
+        content: [
+          "Justice Nagarathna's anticipated appointment also brings attention to a larger issue: the representation of women in India's judicial institutions.",
+
+          "The first woman judge of the Supreme Court was Justice M. Fathima Beevi, appointed on October 6, 1989. Her appointment came nearly four decades after the Supreme Court was established.",
+
+          "In 1991, Justice Leila Seth became the first woman Chief Justice of a State High Court when she took charge of the Himachal Pradesh High Court.",
+
+          "These milestones were important, but women's representation at the highest levels of the judiciary has remained a subject of continuing discussion.",
+
+          "The Supreme Court Observer's analysis, The First Woman Problem, has highlighted the limited number of women who have served on the Supreme Court and the broader challenges concerning gender representation in judicial leadership.",
+
+          "The expected elevation of Justice Nagarathna therefore carries significance beyond the identity of the individual appointed. It raises questions about access to judicial leadership, opportunities for women in the legal profession and the institutional structures that shape judicial appointments."
+        ]
+      },
+
+      {
+        title: "Beyond Being The First",
+
+        content: [
+          "A first appointment is historically significant, but the larger measure of institutional progress lies in whether such milestones become more frequent and whether women have meaningful representation across all levels of the judiciary.",
+
+          "Justice Nagarathna's anticipated elevation would end the long absence of women from the office of Chief Justice of India.",
+
+          "Her judicial opinions on demonetisation, remission, ministerial accountability and corruption also demonstrate the range of constitutional and legal questions addressed during her time on the Supreme Court.",
+
+          "When she takes office, if the expected succession materialises, she will not merely become the first woman to occupy the position. She will also become the head of an institution whose decisions shape constitutional governance, fundamental rights and the administration of justice across the country.",
+
+          "The 36 days may be brief, but the historical significance of the moment will extend well beyond that period."
+        ]
+      }
+    ],
+
+    highlightsTitle: "Profile At A Glance",
+
+    highlights: [
+      {
+        title: "Full Name",
+        description:
+          "Justice Bangalore Venkataramiah Nagarathna."
+      },
+      {
+        title: "Date Of Birth",
+        description:
+          "October 30, 1962; born in Bengaluru, Karnataka."
+      },
+      {
+        title: "Education",
+        description:
+          "B.A. (Honours) in History from Jesus and Mary College, University of Delhi, and LL.B. from Campus Law Centre, University of Delhi."
+      },
+      {
+        title: "Legal Practice",
+        description:
+          "Began practising law in 1987."
+      },
+      {
+        title: "Karnataka High Court",
+        description:
+          "Appointed Additional Judge on February 18, 2008, and became Permanent Judge on February 17, 2010."
+      },
+      {
+        title: "Supreme Court",
+        description:
+          "Elevated to the Supreme Court on August 31, 2021."
+      },
+      {
+        title: "Family Connection",
+        description:
+          "Daughter of former Chief Justice of India Justice E.S. Venkataramiah."
+      },
+      {
+        title: "Expected Historic Milestone",
+        description:
+          "Expected to become India's first woman Chief Justice of India on September 24, 2027."
+      },
+      {
+        title: "Expected Tenure",
+        description:
+          "Approximately 36 days, until her scheduled retirement on October 29, 2027."
+      }
+    ],
+
+    legalSignificance:
+      "Justice B.V. Nagarathna's anticipated elevation would mark a historic milestone in the representation of women in India's higher judiciary. Her judicial career has included significant opinions on executive power, statutory procedure, remission, freedom of speech and corruption. Her expected appointment also brings attention to the broader questions of gender representation and access to judicial leadership in constitutional institutions.",
+
+    disclaimer:
+      "This article is intended solely for informational purposes and provides an editorial profile based on publicly available judicial and biographical information. Justice B.V. Nagarathna's expected elevation to the office of Chief Justice of India remains subject to the formal constitutional appointment process. The anticipated succession dates and tenure may be subject to change."
+  },
+
+
 
 
 
